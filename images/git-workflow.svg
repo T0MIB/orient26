@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-labelledby="title desc">
+  <title id="title">Git workflow for this learning portfolio</title>
+  <desc id="desc">Laptop, Git repository, GitHub, and homepages.tuni.fi connected in a publish flow</desc>
+  <rect width="760" height="220" fill="#e4f4ec"/>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <rect x="24" y="58" width="150" height="90" rx="12" fill="#0f6b4c"/>
+    <text x="99" y="102" fill="#fff" font-size="16" font-weight="700">My laptop</text>
+    <text x="99" y="124" fill="#e8f6ee" font-size="12">edit HTML/CSS</text>
+
+    <rect x="214" y="58" width="150" height="90" rx="12" fill="#0a4633"/>
+    <text x="289" y="102" fill="#fff" font-size="16" font-weight="700">Git</text>
+    <text x="289" y="124" fill="#e8f6ee" font-size="12">commit locally</text>
+
+    <rect x="404" y="58" width="150" height="90" rx="12" fill="#c45c26"/>
+    <text x="479" y="102" fill="#fff" font-size="16" font-weight="700">GitHub</text>
+    <text x="479" y="124" fill="#e8f6ee" font-size="12">origin / backup</text>
+
+    <rect x="594" y="58" width="142" height="90" rx="12" fill="#1b2420"/>
+    <text x="665" y="96" fill="#fff" font-size="15" font-weight="700">homepages</text>
+    <text x="665" y="116" fill="#e8f6ee" font-size="12">Apache server</text>
+    <text x="665" y="134" fill="#e8f6ee" font-size="12">git pull</text>
+
+    <text x="182" y="50" fill="#0a4633" font-size="18">’</text>
+    <text x="372" y="50" fill="#0a4633" font-size="18">’</text>
+    <text x="562" y="50" fill="#0a4633" font-size="18">’</text>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+/* Main stylesheet for Tomas Boledovic WLP – Orientation to ICT 2026 */
+
+:root {
+  --bg: #f3f6f4;
+  --paper: #ffffff;
+  --ink: #1b2420;
+  --muted: #5a6b62;
+  --line: #d5e0d8;
+  --brand: #0f6b4c;
+  --brand-dark: #0a4633;
+  --brand-soft: #e4f4ec;
+  --accent: #c45c26;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.site-header {
+  background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+  color: #fff;
+  padding: 1.6rem 1.2rem 1.3rem;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.7rem;
+}
+
+.site-header p {
+  margin: 0.35rem 0 0;
+  opacity: 0.9;
+}
+
+.site-nav {
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding: 0.45rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.site-nav a {
+  text-decoration: none;
+  color: var(--brand-dark);
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+}
+
+.site-nav a:hover {
+  background: var(--brand-soft);
+}
+
+.site-nav a[aria-current="page"] {
+  background: var(--brand);
+  color: #fff;
+}
+
+main {
+  max-width: 920px;
+  margin: 1.4rem auto 2rem;
+  padding: 0 1rem;
+}
+
+.panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.15rem;
+}
+
+.panel h2 {
+  margin-top: 0;
+  color: var(--brand-dark);
+}
+
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 0 1rem 2rem;
+}

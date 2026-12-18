@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" role="img">
+  <title>Map of the Tuni IT systems I use most</title>
+  <rect width="760" height="260" fill="#fbfdfc"/>
+  <text x="24" y="36" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0a4633">TUNI account (id.tuni.fi)</text>
+  <g font-family="Segoe UI, sans-serif" font-size="13" fill="#1b2420">
+    <rect x="24" y="56" width="170" height="70" rx="10" fill="#e4f4ec" stroke="#0f6b4c"/>
+    <text x="40" y="86" font-weight="700">Pakki</text>
+    <text x="40" y="106">enrol + PSP</text>
+    <rect x="210" y="56" width="170" height="70" rx="10" fill="#e4f4ec" stroke="#0f6b4c"/>
+    <text x="226" y="86" font-weight="700">Lukkarikone</text>
+    <text x="226" y="106">timetable</text>
+    <rect x="396" y="56" width="170" height="70" rx="10" fill="#e4f4ec" stroke="#0f6b4c"/>
+    <text x="412" y="86" font-weight="700">Moodle</text>
+    <text x="412" y="106">course work</text>
+    <rect x="582" y="56" width="154" height="70" rx="10" fill="#e4f4ec" stroke="#0f6b4c"/>
+    <text x="598" y="86" font-weight="700">Outlook</text>
+    <text x="598" y="106">official mail</text>
+    <rect x="24" y="148" width="170" height="70" rx="10" fill="#fff6ef" stroke="#c45c26"/>
+    <text x="40" y="178" font-weight="700">Tuudo</text>
+    <text x="40" y="198">phone app</text>
+    <rect x="210" y="148" width="170" height="70" rx="10" fill="#fff6ef" stroke="#c45c26"/>
+    <text x="226" y="178" font-weight="700">O365</text>
+    <text x="226" y="198">Word Excel Teams</text>
+    <rect x="396" y="148" width="170" height="70" rx="10" fill="#fff6ef" stroke="#c45c26"/>
+    <text x="412" y="178" font-weight="700">GitLab TAMK</text>
+    <text x="412" y="198">gitlab.tamk.cloud</text>
+    <rect x="582" y="148" width="154" height="70" rx="10" fill="#fff6ef" stroke="#c45c26"/>
+    <text x="598" y="178" font-weight="700">Homepages</text>
+    <text x="598" y="198">this site</text>
+  </g>
+</svg>

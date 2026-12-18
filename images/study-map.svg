@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" role="img">
+  <title>Where I look up TAMK study information</title>
+  <rect width="760" height="210" fill="#e4f4ec"/>
+  <g font-family="Segoe UI, sans-serif" text-anchor="middle">
+    <rect x="30" y="50" width="160" height="90" rx="12" fill="#0f6b4c"/>
+    <text x="110" y="90" fill="#fff" font-weight="700" font-size="15">Student Guide</text>
+    <text x="110" y="112" fill="#e8f6ee" font-size="12">rules &amp; how-to</text>
+    <rect x="210" y="50" width="160" height="90" rx="12" fill="#0a4633"/>
+    <text x="290" y="90" fill="#fff" font-weight="700" font-size="15">Study Guide</text>
+    <text x="290" y="112" fill="#e8f6ee" font-size="12">curriculum</text>
+    <rect x="390" y="50" width="160" height="90" rx="12" fill="#c45c26"/>
+    <text x="470" y="90" fill="#fff" font-weight="700" font-size="15">Intranet</text>
+    <text x="470" y="112" fill="#e8f6ee" font-size="12">news &amp; forms</text>
+    <rect x="570" y="50" width="160" height="90" rx="12" fill="#1b2420"/>
+    <text x="650" y="90" fill="#fff" font-weight="700" font-size="15">Pakki</text>
+    <text x="650" y="112" fill="#e8f6ee" font-size="12">my own data</text>
+  </g>
+</svg>

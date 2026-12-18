@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Excel skills – Web Learning Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Excel skills</h1>
+    <p>Formulas and formatting I practised for the study plan</p>
+  </header>
+
+  <nav class="site-nav" aria-label="Portfolio pages">
+    <a href="index.html">Home</a>
+    <a href="it.html">IT systems</a>
+    <a href="study.html">Study info</a>
+    <a href="excel.html" aria-current="page">Excel</a>
+    <a href="git.html">Git</a>
+    <a href="productivity.html">Productivity</a>
+  </nav>
+
+  <main>
+    <section class="panel">
+      <h2>What I built</h2>
+      <p>Earlier in the course I made an Individual Study Plan spreadsheet. I listed courses, credits and status, then used formulas so totals update when I mark a course done. The file lives in OneDrive so I can open it in the browser or in desktop Excel.</p>
+      <figure>
+        <img src="images/excel-example.svg" width="720" height="280" alt="Example table with courses, credits, status colours and SUM and SUMIF formulas">
+        <figcaption>Example of the same idea: status colours plus <code>SUM</code> and <code>SUMIF</code> for totals.</figcaption>
+      </figure>
+      <p class="callout">Finnish Excel uses <code>;</code> between arguments. English Excel uses <code>,</code>. If a formula shows an error after I copy it from a tutorial, I first change the separator.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Formulas I keep using</h2>
+      <table class="data-table">
+        <tr>
+          <th>Need</th>
+          <th>English Excel</th>
+          <th>What it does</th>
+        </tr>
+        <tr>
+          <td>Add credits</td>
+          <td><code>=SUM(B2:B20)</code></td>
+          <td>Total of a credit column.</td>
+        </tr>
+        <tr>
+          <td>Average</td>
+          <td><code>=AVERAGE(B2:B20)</code></td>
+          <td>Mean value, useful for grade lists.</td>
+        </tr>
+        <tr>
+          <td>Condition</td>
+          <td><code>=IF(E2&gt;=240,"Ready","Not yet")</code></td>
+          <td>Shows a message when the degree credit target is reached.</td>
+        </tr>
+        <tr>
+          <td>Add only completed</td>
+          <td><code>=SUMIF(C2:C20,"Done",B2:B20)</code></td>
+          <td>Sums credits where status is Done.</td>
+        </tr>
+        <tr>
+          <td>Count rows</td>
+          <td><code>=COUNTIF(C2:C20,"Todo")</code></td>
+          <td>How many courses are still open.</td>
+        </tr>
+        <tr>
+          <td>Look up a value</td>
+          <td><code>=XLOOKUP(A2,courses!A:A,courses!B:B)</code></td>
+          <td>Finds a course name or credit value from another sheet.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>Conditional formatting</h2>
+      <p>I colour the status column automatically:</p>
+      <ul>
+        <li>green if the cell is <code>Done</code></li>
+        <li>yellow if it is <code>In progress</code></li>
+        <li>orange if it is <code>Todo</code></li>
+      </ul>
+      <p>The colour is a rule on the range, not paint I click on every row. When I change the text, the colour follows.</p>
+      <p>Other tricks that helped: Format as Table (filters), freeze the header row, and a simple bar chart of completed vs remaining credits.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">Updated 18 December 2026 · <a href="index.html">Back to home</a></footer>
+</body>
+</html>

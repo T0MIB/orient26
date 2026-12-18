@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img">
+  <title>Mac habits I use for school work</title>
+  <rect width="720" height="200" fill="#fbfdfc"/>
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="20" y="40" width="210" height="120" rx="12" fill="#0f6b4c"/>
+    <text x="40" y="85" fill="#fff" font-weight="700" font-size="16">Focus</text>
+    <text x="40" y="110" fill="#e8f6ee" font-size="13">one task window</text>
+    <text x="40" y="130" fill="#e8f6ee" font-size="13">Do Not Disturb</text>
+    <rect x="250" y="40" width="210" height="120" rx="12" fill="#0a4633"/>
+    <text x="270" y="85" fill="#fff" font-weight="700" font-size="16">Shortcuts</text>
+    <text x="270" y="110" fill="#e8f6ee" font-size="13">Cmd-Tab, Spotlight</text>
+    <text x="270" y="130" fill="#e8f6ee" font-size="13">split windows</text>
+    <rect x="480" y="40" width="220" height="120" rx="12" fill="#c45c26"/>
+    <text x="500" y="85" fill="#fff" font-weight="700" font-size="16">Capture</text>
+    <text x="500" y="110" fill="#e8f6ee" font-size="13">screenshot notes</text>
+    <text x="500" y="130" fill="#e8f6ee" font-size="13">calendar + lists</text>
+  </g>
+</svg>

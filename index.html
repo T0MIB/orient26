@@ -1,24 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Web Learning Diary - Orientation to ICT 2026</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Learning Portfolio – Orientation to ICT 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra.css">
 </head>
 <body>
-    <h1>Web Learning Diary - Orientation to ICT 2026</h1>
-    <p>The idea of this website is to collect the learning experiences of the course "Orientation to ICT 2026".</p>
-    
-    <h3>Topics of the course</h3>
-    <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="suomi.html">Suomen kielen opit</a></li>
-    </ul>
+  <header class="site-header">
+    <h1>Web Learning Portfolio</h1>
+    <p>Tomas Boledovic · Orientation to ICT 2026 · TAMK</p>
+  </header>
 
-    <h3>WIP and future topics</h3>
-    <ul>
-        <li><a href="tuni-it.html">Tuni IT systems</a></li>
-        <li><a href="excel.html">Excel skills - tips for excelling in Excel</a></li>
-        <li><a href="agile.html">Agile Web development (Trello, Kanban etc)</a></li>
-    </ul>
+  <nav class="site-nav" aria-label="Portfolio pages">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="it.html">IT systems</a>
+    <a href="study.html">Study info</a>
+    <a href="excel.html">Excel</a>
+    <a href="git.html">Git</a>
+    <a href="productivity.html">Productivity</a>
+  </nav>
+
+  <main>
+    <section class="panel">
+      <h2>What this site is</h2>
+      <p class="lead">This is my Web Learning Portfolio for the course Orientation to ICT 2026. I keep short notes about the tools, study rules and work habits we practised, and I publish the pages with Git to <a href="https://homepages.tuni.fi/tomas.boledovic/orient26/">homepages.tuni.fi</a>.</p>
+      <p>The first version of this site was a single <code>index.html</code> file. This final version splits the topics into separate HTML pages, uses images, and has two CSS files: <code>css/style.css</code> for layout and <code>css/extra.css</code> for tables, figures and code.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Pages</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3><a href="it.html">it.html</a></h3>
+          <p>Top Tuni IT systems: Pakki, Lukkarikone, Tuudo, Microsoft 365, GitLab and homepages.</p>
+        </article>
+        <article class="card">
+          <h3><a href="study.html">study.html</a></h3>
+          <p>Study information from the Student's Guide and intranet: curriculum, rules, training, thesis.</p>
+        </article>
+        <article class="card">
+          <h3><a href="excel.html">excel.html</a></h3>
+          <p>Excel formulas, conditions and formatting that I used in the study-plan spreadsheet.</p>
+        </article>
+        <article class="card">
+          <h3><a href="git.html">git.html</a></h3>
+          <p>Git commands I actually use to maintain this static site.</p>
+        </article>
+        <article class="card">
+          <h3><a href="productivity.html">productivity.html</a></h3>
+          <p>Mac shortcuts and work habits that save time on my own laptop.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>How I publish the pages</h2>
+      <p>I edit files locally, commit them with Git, push the repository, then update the copy on the university homepage server so Apache can serve the HTML.</p>
+      <figure>
+        <img src="images/git-workflow.svg" width="760" height="220" alt="Flow from laptop to Git to GitHub to homepages.tuni.fi">
+        <figcaption>Edit on my computer, commit, push, then pull on the homepage server.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">Updated 18 December 2026 · Tomas Boledovic</footer>
 </body>
 </html>

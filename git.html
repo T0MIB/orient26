@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git – Web Learning Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Git for this static site</h1>
+    <p>Commands I use to keep the portfolio in version control</p>
+  </header>
+
+  <nav class="site-nav" aria-label="Portfolio pages">
+    <a href="index.html">Home</a>
+    <a href="it.html">IT systems</a>
+    <a href="study.html">Study info</a>
+    <a href="excel.html">Excel</a>
+    <a href="git.html" aria-current="page">Git</a>
+    <a href="productivity.html">Productivity</a>
+  </nav>
+
+  <main>
+    <section class="panel">
+      <h2>Why Git belongs in a HTML course</h2>
+      <p>The pages are ordinary files. Git stores every saved version so I can see what changed, go back if I break a page, and copy the same files to GitHub and to <code>homepages.tuni.fi</code>.</p>
+      <figure>
+        <img src="images/git-workflow.svg" width="760" height="220" alt="Laptop to Git to GitHub to the university homepage server">
+        <figcaption>Local commit first, then push. The public site updates only after the server copy is pulled.</figcaption>
+      </figure>
+    </section>
+
+    <section class="panel">
+      <h2>Everyday commands</h2>
+      <table class="data-table">
+        <tr>
+          <th>Command</th>
+          <th>When I run it</th>
+        </tr>
+        <tr>
+          <td><code>git status</code></td>
+          <td>See which files I edited before I commit.</td>
+        </tr>
+        <tr>
+          <td><code>git diff</code></td>
+          <td>Read the actual HTML/CSS changes.</td>
+        </tr>
+        <tr>
+          <td><code>git add .</code></td>
+          <td>Stage the new pages and images.</td>
+        </tr>
+        <tr>
+          <td><code>git commit -m "message"</code></td>
+          <td>Save a snapshot. I write why I changed the files, not only “update”.</td>
+        </tr>
+        <tr>
+          <td><code>git log --oneline</code></td>
+          <td>Quick history of this repository.</td>
+        </tr>
+        <tr>
+          <td><code>git remote -v</code></td>
+          <td>Check that <code>origin</code> points to GitHub.</td>
+        </tr>
+        <tr>
+          <td><code>git push</code></td>
+          <td>Upload commits to GitHub.</td>
+        </tr>
+        <tr>
+          <td><code>git pull</code></td>
+          <td>On the homepage server: download the latest commits and refresh the public files.</td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>Starting a repository (once)</h2>
+      <pre><code>git init
+git add .
+git commit -m "Add first WLD page"
+git branch -M main
+git remote add origin https://github.com/T0MIB/orient26.git
+git push -u origin main</code></pre>
+      <p>After that, the loop is only: edit → <code>status</code> → <code>add</code> → <code>commit</code> → <code>push</code> → <code>pull</code> on the server.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Mistakes I already made</h2>
+      <ul>
+        <li>Editing files on the server and on the laptop at the same time. Then <code>git pull</code> complains. I now edit only locally.</li>
+        <li>Forgetting images. HTML can be committed while <code>images/</code> is still untracked, so the page looks empty online.</li>
+        <li>Pushing to GitHub and assuming the homepage updated. Apache serves the server folder, not GitHub.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">Updated 18 December 2026 · <a href="index.html">Back to home</a></footer>
+</body>
+</html>

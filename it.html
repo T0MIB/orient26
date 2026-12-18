@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuni IT systems – Web Learning Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Top Tuni IT systems</h1>
+    <p>Tools I use every week as a TAMK student</p>
+  </header>
+
+  <nav class="site-nav" aria-label="Portfolio pages">
+    <a href="index.html">Home</a>
+    <a href="it.html" aria-current="page">IT systems</a>
+    <a href="study.html">Study info</a>
+    <a href="excel.html">Excel</a>
+    <a href="git.html">Git</a>
+    <a href="productivity.html">Productivity</a>
+  </nav>
+
+  <main>
+    <section class="panel">
+      <h2>One account, many services</h2>
+      <p>Almost everything starts from the TUNI account. I manage it at <a href="https://id.tuni.fi">id.tuni.fi</a>: password, MFA and extra rights such as homepages. If something is broken I open <a href="https://helpdesk.tuni.fi">helpdesk.tuni.fi</a>.</p>
+      <figure>
+        <img src="images/it-systems.svg" width="760" height="260" alt="Boxes for Pakki, Lukkarikone, Moodle, Outlook, Tuudo, Office 365, GitLab and homepages">
+        <figcaption>The systems I keep bookmarked. Green ones are daily, orange ones I use for projects and publishing.</figcaption>
+      </figure>
+    </section>
+
+    <section class="panel">
+      <h2>Core campus systems</h2>
+      <table class="data-table">
+        <tr>
+          <th>System</th>
+          <th>What I use it for</th>
+          <th>Link</th>
+        </tr>
+        <tr>
+          <td>Pakki</td>
+          <td>Enrol to implementations, check grades, keep the personal study plan (PSP / HOPS) up to date. I open it on a computer, not on a phone.</td>
+          <td><a href="https://peppi-student.tuni.fi">peppi-student.tuni.fi</a></td>
+        </tr>
+        <tr>
+          <td>Lukkarikone</td>
+          <td>Automatic timetable from the courses I enrolled to. I also search the sibling group if I need another time slot.</td>
+          <td><a href="https://lukkarikone.tuni.fi/">lukkarikone.tuni.fi</a></td>
+        </tr>
+        <tr>
+          <td>Tuudo</td>
+          <td>Phone view of the schedule, credits and campus map. Fast to check between classes.</td>
+          <td>App Store / Google Play</td>
+        </tr>
+        <tr>
+          <td>Moodle</td>
+          <td>Course materials, assignment texts and deadlines for this Orientation course.</td>
+          <td><a href="https://moodle.tuni.fi">moodle.tuni.fi</a></td>
+        </tr>
+        <tr>
+          <td>Intranet</td>
+          <td>News, student handbook links and service pages that are not public.</td>
+          <td><a href="https://intra.tuni.fi/en">intra.tuni.fi</a></td>
+        </tr>
+        <tr>
+          <td>Microsoft 365</td>
+          <td>Outlook mail (<code>tomas.boledovic@tuni.fi</code>), Teams, OneDrive, Word, Excel, PowerPoint.</td>
+          <td><a href="https://outlook.office.com/mail/tuni.fi">Outlook</a></td>
+        </tr>
+        <tr>
+          <td>Homepages</td>
+          <td>Static HTML for this portfolio. Apache serves the files after I update them from Git.</td>
+          <td><a href="https://homepages.tuni.fi/tomas.boledovic/orient26/">homepages.tuni.fi</a></td>
+        </tr>
+        <tr>
+          <td>TAMK GitLab</td>
+          <td>Course Git server for ICT. Register with a tuni.fi address; it is separate from the intranet login.</td>
+          <td><a href="https://gitlab.tamk.cloud/">gitlab.tamk.cloud</a></td>
+        </tr>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>External systems I also met</h2>
+      <ul>
+        <li><strong>HAKA</strong> – university login used by many Finnish services. If a site asks for HAKA, I choose Tampere Universities and use the TUNI account.</li>
+        <li><strong>Eduroam</strong> – campus Wi-Fi. I install it with geteduroam so the password is stored correctly.</li>
+        <li><strong>EduVPN</strong> – needed from home when a campus-only service (like some homepage tools) is blocked.</li>
+        <li><strong>CSC / cPouta</strong> – cloud computers for later computing courses. I have not used it yet, but it is part of the Finnish research/IT toolbox.</li>
+      </ul>
+      <p class="callout">Practical trick: if Pakki or Lukkarikone looks empty, I first check that I enrolled on the correct implementation in Pakki. The timetable is built from enrolments, not from the curriculum list alone.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">Updated 18 December 2026 · <a href="index.html">Back to home</a></footer>
+</body>
+</html>
